@@ -1,0 +1,13 @@
+{
+  "query": "SELECT COUNT(*) as total_employees FROM employees;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user q2GBR3AdobpFfS4.88368a588aa3 --database PQ5vjyDdBcveMC6QacjUdN --execute SELECT COUNT(*) as total_employees FROM employees;",
+  "rows": [
+    {
+      "total_employees": "33"
+    }
+  ],
+  "messages": [],
+  "stdout": "total_employees\n33\n",
+  "stderr": "",
+  "execution_time_ms": 1618
+}

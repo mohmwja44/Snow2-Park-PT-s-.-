@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM employees WHERE ibsId LIKE 'test-%' OR ibsId LIKE 'list-%' OR ibsId LIKE 'get-%' OR ibsId LIKE 'shift-%' OR name LIKE 'Test %' OR name LIKE 'Employee %' OR name LIKE 'List %' OR name LIKE 'Get %' OR name LIKE 'Shift %';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user q2GBR3AdobpFfS4.88368a588aa3 --database PQ5vjyDdBcveMC6QacjUdN --execute DELETE FROM employees WHERE ibsId LIKE 'test-%' OR ibsId LIKE 'list-%' OR ibsId LIKE 'get-%' OR ibsId LIKE 'shift-%' OR name LIKE 'Test %' OR name LIKE 'Employee %' OR name LIKE 'List %' OR name LIKE 'Get %' OR name LIKE 'Shift %';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1541
+}

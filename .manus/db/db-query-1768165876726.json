@@ -1,0 +1,13 @@
+{
+  "query": "SELECT CONCAT('ibsId: ', ibsId, ' | name: ', name) as employee_info FROM employees WHERE ibsId = '425299';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user q2GBR3AdobpFfS4.88368a588aa3 --database PQ5vjyDdBcveMC6QacjUdN --execute SELECT CONCAT('ibsId: ', ibsId, ' | name: ', name) as employee_info FROM employees WHERE ibsId = '425299';",
+  "rows": [
+    {
+      "employee_info": "ibsId: 425299 | name: Adham Elshandour"
+    }
+  ],
+  "messages": [],
+  "stdout": "employee_info\nibsId: 425299 | name: Adham Elshandour\n",
+  "stderr": "",
+  "execution_time_ms": 1534
+}

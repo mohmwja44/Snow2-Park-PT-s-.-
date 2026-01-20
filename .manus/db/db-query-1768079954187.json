@@ -1,0 +1,118 @@
+{
+  "query": "SELECT COUNT(*) as total_employees FROM employees; SELECT id, ibsId, name, isAdmin FROM employees ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user q2GBR3AdobpFfS4.88368a588aa3 --database PQ5vjyDdBcveMC6QacjUdN --execute SELECT COUNT(*) as total_employees FROM employees; SELECT id, ibsId, name, isAdmin FROM employees ORDER BY id;",
+  "rows": [
+    {
+      "total_employees": "34"
+    },
+    {
+      "total_employees": "id\tibsId\tname\tisAdmin"
+    },
+    {
+      "total_employees": "1\t392848\tAkram Mostafa\t0"
+    },
+    {
+      "total_employees": "2\t453219\tMohamed Tamer\t0"
+    },
+    {
+      "total_employees": "12\t407280\tM.Ehab Nilo\t0"
+    },
+    {
+      "total_employees": "13\t410029\tZiad Ahmed\t0"
+    },
+    {
+      "total_employees": "14\t420045\tMazen Mahdy\t0"
+    },
+    {
+      "total_employees": "15\t423305\tWaleed Mohamed\t0"
+    },
+    {
+      "total_employees": "16\t397660\tBasel Emad\t0"
+    },
+    {
+      "total_employees": "17\t439287\tMohamed Haggag\t0"
+    },
+    {
+      "total_employees": "18\t434446\tAhmed Hany\t0"
+    },
+    {
+      "total_employees": "19\t435084\tAhmed Ezzat\t0"
+    },
+    {
+      "total_employees": "20\t436999\tYoussef Sami\t0"
+    },
+    {
+      "total_employees": "21\t439284\tAmr Khaled\t0"
+    },
+    {
+      "total_employees": "22\t435430\tNawal Ahmed\t0"
+    },
+    {
+      "total_employees": "23\t441472\tMobsher Mahmoud\t0"
+    },
+    {
+      "total_employees": "24\t422558\tAmir Selim\t0"
+    },
+    {
+      "total_employees": "25\t447144\tMohamed Awad\t0"
+    },
+    {
+      "total_employees": "26\t447140\tRonza\t0"
+    },
+    {
+      "total_employees": "27\t447141\tAhmed Hawkas\t0"
+    },
+    {
+      "total_employees": "28\t417441\tBasmala\t0"
+    },
+    {
+      "total_employees": "29\t449527\tM.Ashraf Hamzawy\t0"
+    },
+    {
+      "total_employees": "30\t449529\tFelopateer\t0"
+    },
+    {
+      "total_employees": "31\t435083\tSaber Ramadan\t0"
+    },
+    {
+      "total_employees": "32\t440784\tMohamed Gaber\t0"
+    },
+    {
+      "total_employees": "33\t440783\tMalak Abdelsalam\t0"
+    },
+    {
+      "total_employees": "34\t451729\tAbdullah Ahmed Saeed\t0"
+    },
+    {
+      "total_employees": "35\t449528\tIbrahim Wael\t0"
+    },
+    {
+      "total_employees": "36\t425299\tAdham Elshandour\t0"
+    },
+    {
+      "total_employees": "37\t427408\tMohanad Hatem\t0"
+    },
+    {
+      "total_employees": "38\t442605\tZiad Mohamed Ibrahim\t0"
+    },
+    {
+      "total_employees": "39\t453222\tAbdelrahman Mohsen\t0"
+    },
+    {
+      "total_employees": "40\t420040\tAshraf Elsayed\t0"
+    },
+    {
+      "total_employees": "41\t440778\tMohamed Eissa\t0"
+    },
+    {
+      "total_employees": "30010\t000000\tMohammed Tamer\t1"
+    },
+    {
+      "total_employees": "60010\t833\tMohammed Tamer\t0"
+    }
+  ],
+  "messages": [],
+  "stdout": "total_employees\n34\nid\tibsId\tname\tisAdmin\n1\t392848\tAkram Mostafa\t0\n2\t453219\tMohamed Tamer\t0\n12\t407280\tM.Ehab Nilo\t0\n13\t410029\tZiad Ahmed\t0\n14\t420045\tMazen Mahdy\t0\n15\t423305\tWaleed Mohamed\t0\n16\t397660\tBasel Emad\t0\n17\t439287\tMohamed Haggag\t0\n18\t434446\tAhmed Hany\t0\n19\t435084\tAhmed Ezzat\t0\n20\t436999\tYoussef Sami\t0\n21\t439284\tAmr Khaled\t0\n22\t435430\tNawal Ahmed\t0\n23\t441472\tMobsher Mahmoud\t0\n24\t422558\tAmir Selim\t0\n25\t447144\tMohamed Awad\t0\n26\t447140\tRonza\t0\n27\t447141\tAhmed Hawkas\t0\n28\t417441\tBasmala\t0\n29\t449527\tM.Ashraf Hamzawy\t0\n30\t449529\tFelopateer\t0\n31\t435083\tSaber Ramadan\t0\n32\t440784\tMohamed Gaber\t0\n33\t440783\tMalak Abdelsalam\t0\n34\t451729\tAbdullah Ahmed Saeed\t0\n35\t449528\tIbrahim Wael\t0\n36\t425299\tAdham Elshandour\t0\n37\t427408\tMohanad Hatem\t0\n38\t442605\tZiad Mohamed Ibrahim\t0\n39\t453222\tAbdelrahman Mohsen\t0\n40\t420040\tAshraf Elsayed\t0\n41\t440778\tMohamed Eissa\t0\n30010\t000000\tMohammed Tamer\t1\n60010\t833\tMohammed Tamer\t0\n",
+  "stderr": "",
+  "execution_time_ms": 1724
+}

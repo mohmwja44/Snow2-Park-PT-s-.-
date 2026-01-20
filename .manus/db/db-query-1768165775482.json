@@ -1,0 +1,16 @@
+{
+  "query": "SELECT id, ibsId, name, isAdmin FROM employees WHERE ibsId = '000000';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user q2GBR3AdobpFfS4.88368a588aa3 --database PQ5vjyDdBcveMC6QacjUdN --execute SELECT id, ibsId, name, isAdmin FROM employees WHERE ibsId = '000000';",
+  "rows": [
+    {
+      "id": "30010",
+      "ibsId": "000000",
+      "name": "Mohammed Tamer",
+      "isAdmin": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tibsId\tname\tisAdmin\n30010\t000000\tMohammed Tamer\t1\n",
+  "stderr": "",
+  "execution_time_ms": 1548
+}

@@ -1,0 +1,175 @@
+{
+  "query": "SELECT ibsId, name, isAdmin FROM employees ORDER BY isAdmin DESC, name ASC;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user q2GBR3AdobpFfS4.88368a588aa3 --database PQ5vjyDdBcveMC6QacjUdN --execute SELECT ibsId, name, isAdmin FROM employees ORDER BY isAdmin DESC, name ASC;",
+  "rows": [
+    {
+      "ibsId": "000000",
+      "name": "Omar Shehata",
+      "isAdmin": "1"
+    },
+    {
+      "ibsId": "453222",
+      "name": "Abdelrahman Mohsen",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "451729",
+      "name": "Abdullah Ahmed Saeed",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "425299",
+      "name": "Adham Elshandour",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "435084",
+      "name": "Ahmed Ezzat",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "434446",
+      "name": "Ahmed Hany",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "447141",
+      "name": "Ahmed Hawkas",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "392848",
+      "name": "Akram Mostafa",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "422558",
+      "name": "Amir Selim",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "439284",
+      "name": "Amr Khaled",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "420040",
+      "name": "Ashraf Elsayed",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "397660",
+      "name": "Basel Emad",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "417441",
+      "name": "Basmala",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "449529",
+      "name": "Felopateer",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "449528",
+      "name": "Ibrahim Wael",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "449527",
+      "name": "M.Ashraf Hamzawy",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "407280",
+      "name": "M.Ehab Nilo",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "440783",
+      "name": "Malak Abdelsalam",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "420045",
+      "name": "Mazen Mahdy",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "441472",
+      "name": "Mobsher Mahmoud",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "447144",
+      "name": "Mohamed Awad",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "440778",
+      "name": "Mohamed Eissa",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "440784",
+      "name": "Mohamed Gaber",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "439287",
+      "name": "Mohamed Haggag",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "453219",
+      "name": "Mohamed Tamer",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "427408",
+      "name": "Mohanad Hatem",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "435430",
+      "name": "Nawal Ahmed",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "447140",
+      "name": "Ronza",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "435083",
+      "name": "Saber Ramadan",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "423305",
+      "name": "Waleed Mohamed",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "436999",
+      "name": "Youssef Sami",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "410029",
+      "name": "Ziad Ahmed",
+      "isAdmin": "0"
+    },
+    {
+      "ibsId": "442605",
+      "name": "Ziad Mohamed Ibrahim",
+      "isAdmin": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "ibsId\tname\tisAdmin\n000000\tOmar Shehata\t1\n453222\tAbdelrahman Mohsen\t0\n451729\tAbdullah Ahmed Saeed\t0\n425299\tAdham Elshandour\t0\n435084\tAhmed Ezzat\t0\n434446\tAhmed Hany\t0\n447141\tAhmed Hawkas\t0\n392848\tAkram Mostafa\t0\n422558\tAmir Selim\t0\n439284\tAmr Khaled\t0\n420040\tAshraf Elsayed\t0\n397660\tBasel Emad\t0\n417441\tBasmala\t0\n449529\tFelopateer\t0\n449528\tIbrahim Wael\t0\n449527\tM.Ashraf Hamzawy\t0\n407280\tM.Ehab Nilo\t0\n440783\tMalak Abdelsalam\t0\n420045\tMazen Mahdy\t0\n441472\tMobsher Mahmoud\t0\n447144\tMohamed Awad\t0\n440778\tMohamed Eissa\t0\n440784\tMohamed Gaber\t0\n439287\tMohamed Haggag\t0\n453219\tMohamed Tamer\t0\n427408\tMohanad Hatem\t0\n435430\tNawal Ahmed\t0\n447140\tRonza\t0\n435083\tSaber Ramadan\t0\n423305\tWaleed Mohamed\t0\n436999\tYoussef Sami\t0\n410029\tZiad Ahmed\t0\n442605\tZiad Mohamed Ibrahim\t0\n",
+  "stderr": "",
+  "execution_time_ms": 1542
+}
